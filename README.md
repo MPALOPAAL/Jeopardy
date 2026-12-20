@@ -59,3 +59,11 @@ Edit that file, save, and refresh the page.
 You can also use **Edit Questions / Editar preguntas** in the app to change category names, clues, and answers. Those edits stay in the browser. Use **Export questions.js** if you want a file you can commit in place of the original. **Reset to defaults** restores the original bank in that browser.
 
 If a browser still shows old in-app edits after you change `questions.js`, open **Edit Questions** and choose **Reset to defaults**.
+
+## Jõulu-Jeopardy (Estonian)
+
+A second, Estonian-language Christmas board lives at [`joulud.html`](joulud.html). Open that page, or visit `joulud.html` on the same GitHub Pages site.
+
+- Start-screen switcher links connect the two games.
+- Christmas scores and question edits use a separate `localStorage` key, so they do not overwrite the New Year's Eve game.
+- Categories, clues, and answers are in [`questions-joulud.js`](questions-joulud.js). Use **Muuda küsimusi** in the app to edit them in the browser.
