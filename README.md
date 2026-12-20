@@ -27,8 +27,8 @@ The game loads `questions.js` with a normal script tag, so it works on GitHub Pa
 - Choose **1–10 teams** (default 3) and optionally rename them, then **Start / Comenzar**.
 - Click a gold point value to open a clue. English and Spanish appear together.
 - **Spacebar** reveals or hides the correct response in both languages.
-- **Escape** returns to the board and marks the tile as answered.
-- Click an answered tile to reopen it. Use **Mark unanswered** if a tile was closed by accident.
+- **Escape** or **Continue** returns to the board and marks the tile as answered.
+- Click an answered tile to reopen it.
 - Team **+** / **−** add or subtract the clue value on the question screen, or **100** on the board.
 - Click a team name to rename it during the game.
 - **F** or the Fullscreen button toggles fullscreen.
