@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Year's Eve Jeopardy · Jeopardy de Nochevieja</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2307145c'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='36' font-family='Arial' font-weight='700' fill='%23ffd54a'%3EJ%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Start screen -->
+    <section id="start-screen" class="screen start-screen" aria-label="Start screen">
+      <div class="start-card">
+        <p class="eyebrow">Happy New Year · Feliz Año Nuevo</p>
+        <h1 class="start-title">
+          <span class="title-en">New Year's Eve Jeopardy</span>
+          <span class="title-es">Jeopardy de Nochevieja</span>
+        </h1>
+        <p class="start-lead">
+          A bilingual party board for the living-room TV.
+          <span>Un tablero bilingüe para la fiesta en la sala.</span>
+        </p>
+
+        <div class="start-controls">
+          <label class="field">
+            <span class="field-label">Teams / Equipos</span>
+            <select id="team-count" aria-label="Number of teams"></select>
+          </label>
+
+          <div id="team-name-fields" class="team-name-fields" aria-label="Team names"></div>
+
+          <div class="start-actions">
+            <button type="button" id="btn-start" class="btn btn-gold btn-lg">Start / Comenzar</button>
+            <button type="button" id="btn-continue" class="btn btn-light btn-lg hidden">Continue / Continuar</button>
+          </div>
+        </div>
+
+        <div class="start-secondary">
+          <button type="button" id="btn-edit-start" class="btn btn-ghost">Edit Questions / Editar preguntas</button>
+          <button type="button" id="btn-fullscreen-start" class="btn btn-ghost">Fullscreen / Pantalla completa [F]</button>
+          <button type="button" id="btn-reset-start" class="btn btn-ghost">Reset Game / Reiniciar</button>
+        </div>
+
+        <p class="hint">Press F for fullscreen · Pulsa F para pantalla completa</p>
+      </div>
+    </section>
+
+    <!-- Board screen -->
+    <section id="board-screen" class="screen board-screen hidden" aria-label="Jeopardy board">
+      <header class="topbar">
+        <button type="button" id="btn-menu" class="menu-btn" aria-label="Menu">MENU<br />MENÚ</button>
+        <div class="topbar-title">
+          <span>New Year's Eve Jeopardy</span>
+          <span class="topbar-title-es">Jeopardy de Nochevieja</span>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" id="btn-fullscreen-board" class="btn btn-ghost btn-sm">Fullscreen [F]</button>
+          <button type="button" id="btn-reset-board" class="btn btn-ghost btn-sm">Reset</button>
+        </div>
+      </header>
+
+      <div id="board" class="board" role="grid" aria-label="Question board"></div>
+
+      <footer class="score-dock" id="board-scores" aria-label="Team scores"></footer>
+    </section>
+
+    <!-- Question screen -->
+    <section id="question-screen" class="screen question-screen hidden" aria-label="Clue">
+      <header class="question-topbar">
+        <button type="button" id="btn-continue-clue" class="clue-nav">
+          Continue <kbd>ESC</kbd>
+          <span class="clue-nav-es">Continuar</span>
+        </button>
+        <div id="clue-meta" class="clue-meta"></div>
+        <button type="button" id="btn-reveal" class="clue-nav clue-nav-right">
+          Reveal Correct Response <kbd>Spacebar</kbd>
+          <span class="clue-nav-es">Mostrar respuesta correcta</span>
+        </button>
+      </header>
+
+      <div class="question-body">
+        <div id="question-fit" class="question-fit">
+          <p class="lang-tag">English</p>
+          <p id="question-en" class="question-en"></p>
+          <p class="lang-tag lang-tag-es">Español</p>
+          <p id="question-es" class="question-es"></p>
+
+          <div id="answer-block" class="answer-block hidden">
+            <div class="dotted-rule" aria-hidden="true"></div>
+            <p class="lang-tag">Answer · English</p>
+            <p id="answer-en" class="answer-en"></p>
+            <p class="lang-tag lang-tag-es">Respuesta · Español</p>
+            <p id="answer-es" class="answer-es"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="question-tools">
+        <button type="button" id="btn-toggle-answered" class="btn btn-ghost btn-sm">
+          Mark unanswered / Marcar como no respondida
+        </button>
+      </div>
+
+      <footer class="score-dock" id="question-scores" aria-label="Team scores"></footer>
+    </section>
+  </div>
+
+  <!-- Game menu -->
+  <div id="menu-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="menu-title">
+    <div class="modal-card">
+      <h2 id="menu-title">Menu / Menú</h2>
+      <div class="menu-list">
+        <button type="button" id="btn-edit-menu" class="btn btn-light">Edit Questions / Editar preguntas</button>
+        <button type="button" id="btn-fullscreen-menu" class="btn btn-light">Fullscreen / Pantalla completa [F]</button>
+        <button type="button" id="btn-home-menu" class="btn btn-light">Start Screen / Pantalla de inicio</button>
+        <button type="button" id="btn-reset-menu" class="btn btn-danger">Reset Game / Reiniciar</button>
+        <button type="button" id="btn-close-menu" class="btn btn-gold">Close / Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Rename team -->
+  <div id="rename-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="rename-title">
+    <div class="modal-card modal-card-sm">
+      <h2 id="rename-title">Rename team / Cambiar nombre</h2>
+      <label class="field">
+        <span class="field-label">Team name / Nombre del equipo</span>
+        <input type="text" id="rename-input" maxlength="24" />
+      </label>
+      <div class="modal-actions">
+        <button type="button" id="btn-rename-cancel" class="btn btn-ghost">Cancel / Cancelar</button>
+        <button type="button" id="btn-rename-save" class="btn btn-gold">Save / Guardar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirm reset -->
+  <div id="confirm-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="modal-card modal-card-sm">
+      <h2 id="confirm-title">Reset game? / ¿Reiniciar?</h2>
+      <p id="confirm-message">This clears scores, team names, and answered tiles. Question edits are kept.</p>
+      <div class="modal-actions">
+        <button type="button" id="btn-confirm-cancel" class="btn btn-ghost">Cancel / Cancelar</button>
+        <button type="button" id="btn-confirm-ok" class="btn btn-danger">Reset / Reiniciar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit questions -->
+  <div id="edit-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="edit-title">
+    <div class="modal-card modal-card-xl">
+      <div class="edit-header">
+        <div>
+          <h2 id="edit-title">Edit Questions / Editar preguntas</h2>
+          <p class="edit-help">Changes save in this browser. Export a file if you want to replace questions.js.</p>
+        </div>
+        <button type="button" id="btn-edit-close" class="btn btn-ghost">Close / Cerrar</button>
+      </div>
+      <div id="edit-form" class="edit-form"></div>
+      <div class="edit-footer">
+        <button type="button" id="btn-edit-save" class="btn btn-gold">Save / Guardar</button>
+        <button type="button" id="btn-export-js" class="btn btn-light">Export questions.js</button>
+        <button type="button" id="btn-export-json" class="btn btn-light">Export JSON</button>
+        <button type="button" id="btn-edit-reset" class="btn btn-danger">Reset to defaults / Restaurar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
