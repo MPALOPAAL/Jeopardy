@@ -424,7 +424,7 @@ textarea {
 /* ---------- Question screen ---------- */
 
 .question-screen {
-  grid-template-rows: auto 1fr auto auto;
+  grid-template-rows: auto minmax(0, 1fr) auto;
   background: #1a2f9d;
 }
 
@@ -487,27 +487,37 @@ kbd {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 1.2vh 4vw 0.6vh;
+  padding: 1.2vh 4vw 0.8vh;
   min-height: 0;
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.question-body.is-overflowing {
+  align-items: flex-start;
 }
 
 .question-fit {
   width: min(1400px, 100%);
   text-align: center;
+  font-size: clamp(1.35rem, min(4.3vw, 5.8vh), 3.7rem);
+}
+
+.question-screen.is-revealed .question-fit {
+  font-size: clamp(1.2rem, min(3.9vw, 5.1vh), 3.25rem);
 }
 
 .lang-tag {
-  margin: 0 0 0.3rem;
+  margin: 0 0 0.18em;
   color: var(--gold);
-  font-size: clamp(0.9rem, 1.4vw, 1.15rem);
+  font-size: 0.34em;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 .lang-tag-es {
-  margin-top: 0.9rem;
+  margin-top: 0.52em;
 }
 
 .question-en,
@@ -515,41 +525,35 @@ kbd {
 .answer-en,
 .answer-es {
   margin: 0;
-  line-height: 1.18;
+  line-height: 1.16;
   font-weight: 700;
 }
 
 .question-en {
-  font-size: clamp(1.8rem, 4.3vw, 3.7rem);
+  font-size: 1em;
 }
 
 .question-es {
-  font-size: clamp(1.5rem, 3.5vw, 2.95rem);
+  font-size: 0.82em;
   color: #f4f7ff;
 }
 
 .answer-block {
-  margin-top: 1.1rem;
+  margin-top: 0.42em;
 }
 
 .dotted-rule {
-  border-top: 4px dotted rgba(255, 255, 255, 0.9);
-  margin: 0.4rem 0 1rem;
+  border-top: 0.12em dotted rgba(255, 255, 255, 0.9);
+  margin: 0.12em 0 0.38em;
 }
 
 .answer-en {
-  font-size: clamp(1.8rem, 4vw, 3.4rem);
+  font-size: 0.94em;
 }
 
 .answer-es {
-  font-size: clamp(1.5rem, 3.3vw, 2.8rem);
+  font-size: 0.78em;
   color: var(--gold);
-}
-
-.question-tools {
-  display: flex;
-  justify-content: center;
-  padding: 0.2rem 0.6rem 0.15rem;
 }
 
 /* ---------- Modals ---------- */
@@ -645,6 +649,44 @@ kbd {
 textarea {
   min-height: 72px;
   resize: vertical;
+}
+
+@media (max-height: 820px) {
+  .question-topbar {
+    padding: 0.32rem 0.7rem;
+    gap: 0.5rem;
+  }
+
+  .clue-nav {
+    font-size: clamp(0.92rem, 1.45vw, 1.18rem);
+  }
+
+  .clue-meta {
+    font-size: clamp(1rem, 1.7vw, 1.32rem);
+  }
+
+  .question-body {
+    padding: 0.55vh 3.2vw 0.45vh;
+  }
+
+  .question-screen .score-dock {
+    min-height: 0;
+    padding: 0.32rem 0.55rem 0.38rem;
+  }
+
+  .question-screen .scorecard {
+    padding: 0.26rem 0.35rem 0.28rem;
+  }
+
+  .question-screen .score-value {
+    font-size: clamp(1.2rem, 2.3vw, 1.75rem);
+    margin: 0.1rem 0 0.16rem;
+    padding: 0.18rem 0;
+  }
+
+  .question-screen .score-btn {
+    font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  }
 }
 
 @media (max-width: 900px) {

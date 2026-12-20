@@ -29,7 +29,6 @@
     answerBlock: document.getElementById("answer-block"),
     questionFit: document.getElementById("question-fit"),
     btnReveal: document.getElementById("btn-reveal"),
-    btnToggleAnswered: document.getElementById("btn-toggle-answered"),
     menuModal: document.getElementById("menu-modal"),
     renameModal: document.getElementById("rename-modal"),
     renameInput: document.getElementById("rename-input"),
@@ -298,10 +297,7 @@
     els.btnReveal.innerHTML = state.revealed
       ? 'Hide Correct Response <kbd>Spacebar</kbd><span class="clue-nav-es">Ocultar respuesta</span>'
       : 'Reveal Correct Response <kbd>Spacebar</kbd><span class="clue-nav-es">Mostrar respuesta correcta</span>';
-    var answered = Boolean(state.answered[tileKey(state.current.cat, state.current.row)]);
-    els.btnToggleAnswered.textContent = answered
-      ? "Mark unanswered / Marcar como no respondida"
-      : "Mark answered / Marcar como respondida";
+    els.questionScreen.classList.toggle("is-revealed", Boolean(state.revealed));
     renderScores(els.questionScores, clue.value);
     showScreen("question");
     fitQuestionText();
@@ -309,14 +305,23 @@
 
   function fitQuestionText() {
     var body = document.querySelector(".question-body");
-    var size = 1;
-    els.questionFit.style.fontSize = "";
-    if (!body) {
+    var fit = els.questionFit;
+    var size;
+    var minSize;
+    if (!body || !fit) {
       return;
     }
-    while (els.questionFit.scrollHeight > body.clientHeight && size > 0.7) {
-      size -= 0.04;
-      els.questionFit.style.fontSize = size + "em";
+    fit.style.fontSize = "";
+    body.classList.remove("is-overflowing");
+    body.scrollTop = 0;
+    size = parseFloat(window.getComputedStyle(fit).fontSize) || 24;
+    minSize = Math.max(13, size * 0.48);
+    while (fit.scrollHeight > body.clientHeight && size > minSize) {
+      size -= 1;
+      fit.style.fontSize = size + "px";
+    }
+    if (fit.scrollHeight > body.clientHeight + 1) {
+      body.classList.add("is-overflowing");
     }
   }
 
@@ -575,19 +580,6 @@
 
     document.getElementById("btn-continue-clue").addEventListener("click", closeClue);
     els.btnReveal.addEventListener("click", toggleReveal);
-    els.btnToggleAnswered.addEventListener("click", function () {
-      if (!state.current) {
-        return;
-      }
-      var key = tileKey(state.current.cat, state.current.row);
-      if (state.answered[key]) {
-        delete state.answered[key];
-      } else {
-        state.answered[key] = true;
-      }
-      saveState();
-      renderQuestion();
-    });
 
     els.board.addEventListener("click", function (event) {
       var tile = event.target.closest(".tile");
