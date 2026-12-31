@@ -15,301 +15,361 @@ window.DEFAULT_QUESTIONS = {
   },
   categories: [
     {
-      name: { en: "Venezuela", es: "Venezuela" },
+      name: { en: "2026 Events", es: "Acontecimientos de 2026" },
       clues: [
         {
           value: 100,
           question: {
-            en: "The world's tallest uninterrupted waterfall, located in Venezuela's Canaima National Park.",
-            es: "La cascada ininterrumpida más alta del mundo, ubicada en el Parque Nacional Canaima en Venezuela."
+            en: "The 2026 Winter Olympics were held in this country, in Milan and Cortina d'Ampezzo.",
+            es: "Los Juegos Olímpicos de Invierno de 2026 se celebraron en este país, en Milán y Cortina d'Ampezzo."
           },
           answer: {
-            en: "Angel Falls (979 m)",
-            es: "Salto Ángel (979 m)"
+            en: "Italy",
+            es: "Italia"
           }
         },
         {
           value: 200,
           question: {
-            en: "This iconic Venezuelan cornmeal flatbread is split open and stuffed with fillings like reina pepiada or cheese.",
-            es: "Este icónico pan plano venezolano de harina de maíz se abre y se rellena con ingredientes como reina pepiada o queso."
+            en: "The 2026 FIFA World Cup was the first to be hosted jointly by these three countries.",
+            es: "La Copa Mundial de la FIFA 2026 fue la primera organizada conjuntamente por estos tres países."
           },
           answer: {
-            en: "Arepa",
-            es: "Arepa"
+            en: "United States, Canada, and Mexico",
+            es: "Estados Unidos, Canadá y México"
           }
         },
         {
           value: 300,
           question: {
-            en: "Venezuela's national flower is a purple variety of this plant, known locally as Flor de Mayo.",
-            es: "La flor nacional de Venezuela es una variedad morada de esta planta, conocida localmente como Flor de Mayo."
+            en: "The Eurovision Song Contest 2026 was hosted in this Austrian capital.",
+            es: "El Festival de Eurovisión 2026 se celebró en esta capital austriaca."
           },
           answer: {
-            en: "Orchid (Cattleya mossiae)",
-            es: "Orquídea (Cattleya mossiae)"
+            en: "Vienna",
+            es: "Viena"
           }
         },
         {
           value: 400,
           question: {
-            en: "Known as El Libertador, this Caracas-born general led the independence of Venezuela, Colombia, Ecuador, Peru, and Bolivia.",
-            es: "Conocido como El Libertador, este general nacido en Caracas lideró la independencia de Venezuela, Colombia, Ecuador, Perú y Bolivia."
+            en: "This country beat Argentina 1–0 after extra time to win the 2026 FIFA World Cup.",
+            es: "Este país venció a Argentina 1-0 en la prórroga para ganar la Copa Mundial de la FIFA 2026."
           },
           answer: {
-            en: "Simón Bolívar",
-            es: "Simón Bolívar"
+            en: "Spain",
+            es: "España"
           }
         },
         {
           value: 500,
           question: {
-            en: "This natural phenomenon over Lake Maracaibo produces more lightning strikes per square kilometer than almost anywhere else on Earth.",
-            es: "Este fenómeno natural sobre el lago de Maracaibo produce más relámpagos por kilómetro cuadrado que casi cualquier otro lugar del planeta."
+            en: "In April 2026, NASA's Artemis II crew became the first humans to fly around the Moon since this 1972 Apollo mission.",
+            es: "En abril de 2026, la tripulación de Artemis II de la NASA se convirtió en los primeros humanos en volar alrededor de la Luna desde esta misión Apolo de 1972."
           },
           answer: {
-            en: "Catatumbo lightning",
-            es: "Relámpago del Catatumbo"
+            en: "Apollo 17",
+            es: "Apolo 17"
           }
         }
       ]
     },
     {
-      name: { en: "Estonia", es: "Estonia" },
+      name: { en: "Music & Hits", es: "Música y Éxitos" },
       clues: [
         {
           value: 100,
           question: {
-            en: "The medieval capital of Estonia, famous for its UNESCO-listed Old Town.",
-            es: "La capital medieval de Estonia, famosa por su casco antiguo declarado Patrimonio de la Humanidad por la UNESCO."
+            en: "This Colombian superstar is famous for hits such as \"Hips Don't Lie\" and \"Waka Waka.\"",
+            es: "Esta superestrella colombiana es famosa por éxitos como \"Hips Don't Lie\" y \"Waka Waka\"."
           },
           answer: {
-            en: "Tallinn",
-            es: "Tallin"
+            en: "Shakira",
+            es: "Shakira"
           }
         },
         {
           value: 200,
           question: {
-            en: "This world-famous video calling app was originally developed by Estonian engineers in 2003.",
-            es: "Esta famosa aplicación de videollamadas fue desarrollada originalmente por ingenieros estonios en 2003."
+            en: "This Puerto Rican artist, born Benito Antonio Martínez Ocasio, became a global star with Latin trap and reggaeton hits.",
+            es: "Este artista puertorriqueño, nacido Benito Antonio Martínez Ocasio, se convirtió en estrella mundial con éxitos de trap latino y reguetón."
           },
           answer: {
-            en: "Skype",
-            es: "Skype"
+            en: "Bad Bunny",
+            es: "Bad Bunny"
           }
         },
         {
           value: 300,
           question: {
-            en: "Estonia has more than 2,000 of these in the Baltic Sea — the largest one is called Saaremaa.",
-            es: "Estonia tiene más de 2.000 de estas en el mar Báltico; la más grande se llama Saaremaa."
+            en: "In 2001, Estonia won the Eurovision Song Contest with this song by Tanel Padar, Dave Benton and 2XL.",
+            es: "En 2001, Estonia ganó el Festival de Eurovisión con esta canción de Tanel Padar, Dave Benton y 2XL."
           },
           answer: {
-            en: "Islands",
-            es: "Islas"
+            en: "Everybody",
+            es: "Everybody"
           }
         },
         {
           value: 400,
           question: {
-            en: "In 2005, Estonia became the first country in the world to allow citizens to do this civic duty online nationwide.",
-            es: "En 2005, Estonia se convirtió en el primer país del mundo en permitir a sus ciudadanos realizar este deber cívico por internet a nivel nacional."
+            en: "This Estonian composer invented the tintinnabuli style; one of his best-known works is \"Spiegel im Spiegel.\"",
+            es: "Este compositor estonio inventó el estilo tintinnabuli; una de sus obras más conocidas es \"Spiegel im Spiegel\"."
           },
           answer: {
-            en: "Vote in elections (e-voting)",
-            es: "Votar en elecciones (voto electrónico)"
+            en: "Arvo Pärt",
+            es: "Arvo Pärt"
           }
         },
         {
           value: 500,
           question: {
-            en: "Every five years, tens of thousands of Estonians gather in Tallinn for Laulupidu — a massive festival of this art form.",
-            es: "Cada cinco años, decenas de miles de estonios se reúnen en Tallin para el Laulupidu, un enorme festival de esta forma de arte."
+            en: "This Venezuelan conductor, trained in El Sistema, led the Los Angeles Philharmonic for 17 years and became music director of the New York Philharmonic in 2026.",
+            es: "Este director de orquesta venezolano, formado en El Sistema, dirigió la Filarmónica de Los Ángeles durante 17 años y se convirtió en director musical de la Filarmónica de Nueva York en 2026."
           },
           answer: {
-            en: "Choral singing (Song Festival)",
-            es: "Canto coral (Festival de la Canción)"
+            en: "Gustavo Dudamel",
+            es: "Gustavo Dudamel"
           }
         }
       ]
     },
     {
-      name: { en: "New Year's Eve Traditions", es: "Tradiciones de Año Nuevo" },
+      name: { en: "Movies & Series", es: "Películas y Series" },
       clues: [
         {
           value: 100,
           question: {
-            en: "In Spain and across Latin America (including Venezuela), you eat 12 of these at midnight — one for each chime of the clock.",
-            es: "En España y América Latina (incluida Venezuela), se comen 12 de estas a medianoche, una por cada campanada del reloj."
+            en: "In Disney's Frozen, this cheerful snowman loves warm hugs and dreams of summer.",
+            es: "En Frozen de Disney, este alegre muñeco de nieve adora los abrazos cálidos y sueña con el verano."
           },
           answer: {
-            en: "Grapes",
-            es: "Uvas"
+            en: "Olaf",
+            es: "Olaf"
           }
         },
         {
           value: 200,
           question: {
-            en: "In Venezuela and Colombia, people who want to travel more in the new year run around the block carrying one of these.",
-            es: "En Venezuela y Colombia, quienes quieren viajar más en el año nuevo salen corriendo por la cuadra llevando esto en la mano."
+            en: "James Cameron directed this 1997 epic romance set on a doomed ocean liner.",
+            es: "James Cameron dirigió este romance épico de 1997 ambientado en un transatlántico condenado."
           },
           answer: {
-            en: "An empty suitcase",
-            es: "Una maleta vacía"
+            en: "Titanic",
+            es: "Titanic"
           }
         },
         {
           value: 300,
           question: {
-            en: "In Denmark, it is a sign of friendship and good luck to smash these objects against your friends' front doors on New Year's Eve.",
-            es: "En Dinamarca, es señal de amistad y buena suerte romper estos objetos contra la puerta principal de tus amigos en Nochevieja."
+            en: "This South Korean Netflix series follows desperate contestants playing deadly children's games for a huge cash prize.",
+            es: "Esta serie surcoreana de Netflix sigue a concursantes desesperados que juegan juegos infantiles mortales por un enorme premio en efectivo."
           },
           answer: {
-            en: "Plates (dishes)",
-            es: "Platos"
+            en: "Squid Game",
+            es: "El juego del calamar"
           }
         },
         {
           value: 400,
           question: {
-            en: "In Estonia and Finland, people traditionally melt this (or wax today) and pour it into cold water to predict their fortune for the coming year.",
-            es: "En Estonia y Finlandia, la gente tradicionalmente derrite esto (o cera hoy en día) y lo vierte en agua fría para predecir su fortuna del año entrante."
+            en: "Directed by Bong Joon-ho, this South Korean film became the first non-English-language movie to win the Oscar for Best Picture.",
+            es: "Dirigida por Bong Joon-ho, esta película surcoreana se convirtió en la primera cinta no hablada en inglés en ganar el Oscar a Mejor Película."
           },
           answer: {
-            en: "Tin (õnnetina)",
-            es: "Estaño (õnnetina)"
+            en: "Parasite",
+            es: "Parásitos"
           }
         },
         {
           value: 500,
           question: {
-            en: "In Japan, Buddhist temples ring their bells exactly this many times on New Year's Eve to cleanse away worldly desires.",
-            es: "En Japón, los templos budistas hacen sonar sus campanas exactamente esta cantidad de veces en Nochevieja para purificar los deseos mundanos."
+            en: "Paul Thomas Anderson's film won Best Picture at the 2026 Academy Awards.",
+            es: "La película de Paul Thomas Anderson ganó Mejor Película en los Oscar de 2026."
           },
           answer: {
-            en: "108 times (Joya no Kane)",
-            es: "108 veces (Joya no Kane)"
+            en: "One Battle After Another",
+            es: "Una batalla tras otra"
           }
         }
       ]
     },
     {
-      name: { en: "Christmas Traditions", es: "Tradiciones de Navidad" },
+      name: { en: "Sports & Olympics", es: "Deportes y Olimpiadas" },
       clues: [
         {
           value: 100,
           question: {
-            en: "In Japan, millions of families celebrate Christmas Eve by pre-ordering a festive bucket of fried chicken from this fast-food chain.",
-            es: "En Japón, millones de familias celebran la Nochebuena encargando con anticipación un cubo festivo de pollo frito de esta cadena de comida rápida."
+            en: "The five interlocking Olympic rings represent the union of this many continents.",
+            es: "Los cinco anillos olímpicos entrelazados representan la unión de esta cantidad de continentes."
           },
           answer: {
-            en: "KFC (Kentucky Fried Chicken)",
-            es: "KFC (Kentucky Fried Chicken)"
+            en: "Five",
+            es: "Cinco"
           }
         },
         {
           value: 200,
           question: {
-            en: "In Caracas, Venezuela, streets are closed to cars on Christmas mornings so people can travel to early morning Mass wearing these.",
-            es: "En Caracas, Venezuela, se cierran las calles a los autos las mañanas de Navidad para que la gente vaya a la Misa de Aguinaldo usando esto."
+            en: "Wimbledon is the only tennis Grand Slam still played on this surface.",
+            es: "Wimbledon es el único Grand Slam de tenis que todavía se juega en esta superficie."
           },
           answer: {
-            en: "Roller skates",
-            es: "Patines"
+            en: "Grass",
+            es: "Hierba"
           }
         },
         {
           value: 300,
           question: {
-            en: "In Norway, people hide these household cleaning tools on Christmas Eve so witches and evil spirits can't steal them for a midnight ride.",
-            es: "En Noruega, la gente esconde estos utensilios de limpieza en Nochebuena para que las brujas y los malos espíritus no los roben para volar."
+            en: "This Brazilian club beat Estudiantes 1–0 to win the 2026 Copa Libertadores.",
+            es: "Este club brasileño venció a Estudiantes 1-0 para ganar la Copa Libertadores 2026."
           },
           answer: {
-            en: "Brooms",
-            es: "Escobas"
+            en: "Palmeiras",
+            es: "Palmeiras"
           }
         },
         {
           value: 400,
           question: {
-            en: "In Estonia, it's a beloved Christmas Eve tradition for families to visit this hot wooden room together before dinner.",
-            es: "En Estonia, es una querida tradición de Nochebuena que las familias visiten juntas esta habitación de madera muy caliente antes de la cena."
+            en: "This Italian tennis player beat Alexander Zverev to win the 2026 Wimbledon men's singles title.",
+            es: "Este tenista italiano venció a Alexander Zverev para ganar el título individual masculino de Wimbledon 2026."
           },
           answer: {
-            en: "Sauna",
-            es: "Sauna"
+            en: "Jannik Sinner",
+            es: "Jannik Sinner"
           }
         },
         {
           value: 500,
           question: {
-            en: "In Catalonia (Spain), children feed a smiling wooden log (Caga Tió) all December and tap it with sticks on Christmas Eve so it \"poops\" out these.",
-            es: "En Cataluña (España), los niños alimentan a un tronco de madera sonriente (Caga Tió) todo diciembre y lo golpean con palos en Nochebuena para que \"cague\" esto."
+            en: "This Estonian freestyle skier won Olympic silver in the men's halfpipe at Milano Cortina 2026.",
+            es: "Este esquiador acrobático estonio ganó la plata olímpica en halfpipe masculino en Milano Cortina 2026."
           },
           answer: {
-            en: "Sweets and small gifts",
-            es: "Dulces y pequeños regalos"
+            en: "Henry Sildaru",
+            es: "Henry Sildaru"
           }
         }
       ]
     },
     {
-      name: { en: "World Food & Drinks", es: "Comida y Bebidas del Mundo" },
+      name: { en: "Geography & Travel", es: "Geografía y Viajes" },
       clues: [
         {
           value: 100,
           question: {
-            en: "This Italian layered coffee-flavored dessert literally translates to \"pick me up.\"",
-            es: "Este postre italiano en capas con sabor a café significa literalmente \"levántame\" o \"anímame.\""
+            en: "This is the capital city of Venezuela.",
+            es: "Esta es la ciudad capital de Venezuela."
           },
           answer: {
-            en: "Tiramisu",
-            es: "Tiramisú"
+            en: "Caracas",
+            es: "Caracas"
           }
         },
         {
           value: 200,
           question: {
-            en: "This national dish of Peru features raw fish \"cooked\" in fresh lime juice with red onion and chili.",
-            es: "Este plato nacional de Perú consiste en pescado crudo \"cocinado\" en jugo de lima fresca con cebolla roja y ají."
+            en: "Estonia lies on the eastern coast of this sea, across from Finland.",
+            es: "Estonia se encuentra en la costa oriental de este mar, frente a Finlandia."
           },
           answer: {
-            en: "Ceviche",
-            es: "Ceviche"
+            en: "Baltic Sea",
+            es: "Mar Báltico"
           }
         },
         {
           value: 300,
           question: {
-            en: "In Venezuela, this traditional Christmas parcel of corn dough stuffed with stewed meat, olives, and raisins is wrapped and boiled in plantain leaves.",
-            es: "En Venezuela, este tradicional paquete navideño de masa de maíz relleno de guiso de carne, aceitunas y pasas se envuelve y hierve en hojas de plátano."
+            en: "The world's tallest uninterrupted waterfall, 979 metres high, is in Venezuela's Canaima National Park.",
+            es: "La cascada ininterrumpida más alta del mundo, de 979 metros, está en el Parque Nacional Canaima de Venezuela."
           },
           answer: {
-            en: "Hallaca",
-            es: "Hallaca"
+            en: "Angel Falls",
+            es: "Salto Ángel"
           }
         },
         {
           value: 400,
           question: {
-            en: "This golden spice, the most expensive in the world by weight, is hand-harvested from the delicate red threads of a purple crocus flower.",
-            es: "Esta especia dorada, la más cara del mundo por peso, se cosecha a mano de los delicados hilos rojos de una flor morada de crocus."
+            en: "This is the largest island in Estonia, located in the Baltic Sea.",
+            es: "Esta es la isla más grande de Estonia, situada en el mar Báltico."
           },
           answer: {
-            en: "Saffron",
-            es: "Azafrán"
+            en: "Saaremaa",
+            es: "Saaremaa"
           }
         },
         {
           value: 500,
           question: {
-            en: "Known as verivorst in Estonia and morcilla in Spain and Venezuela, what is the key traditional ingredient in this dark sausage?",
-            es: "Conocida como verivorst en Estonia y morcilla en España y Venezuela, ¿cuál es el ingrediente tradicional clave de esta salchicha oscura?"
+            en: "This large lake forms much of the border between Estonia and Russia.",
+            es: "Este gran lago forma gran parte de la frontera entre Estonia y Rusia."
           },
           answer: {
-            en: "Blood (pork blood)",
-            es: "Sangre (sangre de cerdo)"
+            en: "Lake Peipus (Peipsi)",
+            es: "Lago Peipus (Peipsi)"
+          }
+        }
+      ]
+    },
+    {
+      name: { en: "Cheeses", es: "Quesos" },
+      clues: [
+        {
+          value: 100,
+          question: {
+            en: "This stretchy Italian cheese is the classic topping on pizza Margherita.",
+            es: "Este queso italiano elástico es el ingrediente clásico de la pizza Margarita."
+          },
+          answer: {
+            en: "Mozzarella",
+            es: "Mozzarella"
+          }
+        },
+        {
+          value: 200,
+          question: {
+            en: "This firm cow's-milk cheese takes its name from a village in Somerset, England.",
+            es: "Este queso firme de leche de vaca toma su nombre de un pueblo de Somerset, Inglaterra."
+          },
+          answer: {
+            en: "Cheddar",
+            es: "Cheddar"
+          }
+        },
+        {
+          value: 300,
+          question: {
+            en: "This Dutch cheese is named after a city in South Holland and is often sold in wax-coated wheels.",
+            es: "Este queso neerlandés lleva el nombre de una ciudad de Holanda Meridional y a menudo se vende en ruedas cubiertas de cera."
+          },
+          answer: {
+            en: "Gouda",
+            es: "Gouda"
+          }
+        },
+        {
+          value: 400,
+          question: {
+            en: "This soft Venezuelan cheese, kneaded by hand, is a classic filling for arepas and cachapas.",
+            es: "Este queso venezolano suave, amasado a mano, es un relleno clásico de arepas y cachapas."
+          },
+          answer: {
+            en: "Queso de mano",
+            es: "Queso de mano"
+          }
+        },
+        {
+          value: 500,
+          question: {
+            en: "This French blue cheese is made only from Lacaune sheep's milk and aged in the caves of Roquefort-sur-Soulzon.",
+            es: "Este queso azul francés se elabora solo con leche de oveja Lacaune y se madura en las cuevas de Roquefort-sur-Soulzon."
+          },
+          answer: {
+            en: "Roquefort",
+            es: "Roquefort"
           }
         }
       ]

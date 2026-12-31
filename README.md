@@ -38,7 +38,7 @@ Scores, team names, answered tiles, and in-app question edits are stored in `loc
 
 ## Edit questions
 
-All 5 categories and 25 clues live in [`questions.js`](questions.js). Each clue looks like this:
+All 6 categories and 30 clues live in [`questions.js`](questions.js). Each clue looks like this:
 
 ```js
 {
