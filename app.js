@@ -1,9 +1,11 @@
 (function () {
   "use strict";
 
-  var STATE_KEY = "nye-jeopardy-state-v1";
-  var QUESTIONS_KEY = "nye-jeopardy-questions-v1";
+  var STATE_KEY = "nye-jeopardy-state-v2";
+  var QUESTIONS_KEY = "nye-jeopardy-questions-v2";
   var BOARD_ADJUST = 100;
+  var CATEGORY_COUNT = 6;
+  var CLUES_PER_CATEGORY = 5;
 
   var questions = loadQuestions();
   var state = loadState();
@@ -88,9 +90,9 @@
     return Boolean(
       bank &&
         bank.categories &&
-        bank.categories.length === 5 &&
+        bank.categories.length === CATEGORY_COUNT &&
         bank.categories.every(function (category) {
-          return category && category.name && category.clues && category.clues.length === 5;
+          return category && category.name && category.clues && category.clues.length === CLUES_PER_CATEGORY;
         })
     );
   }
@@ -210,6 +212,8 @@
     var html = "";
     var cat;
     var row;
+    var categoryCount = questions.categories.length;
+    els.board.style.gridTemplateColumns = "repeat(" + categoryCount + ", 1fr)";
     questions.categories.forEach(function (category) {
       html +=
         '<div class="category" role="columnheader"><div class="category-en">' +
@@ -218,8 +222,8 @@
         escapeHtml(category.name.es) +
         "</div></div>";
     });
-    for (row = 0; row < 5; row += 1) {
-      for (cat = 0; cat < 5; cat += 1) {
+    for (row = 0; row < CLUES_PER_CATEGORY; row += 1) {
+      for (cat = 0; cat < categoryCount; cat += 1) {
         var clue = questions.categories[cat].clues[row];
         var answered = Boolean(state.answered[tileKey(cat, row)]);
         html +=
